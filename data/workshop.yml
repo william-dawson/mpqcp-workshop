@@ -116,6 +116,8 @@ speakers:
     affiliation: {en: Hokkaido University, ja: 北海道大学}
   - name: {en: Ayako Nakata, ja: 中田彩子}
     affiliation: {en: National Institute for Materials Science, ja: 物質・材料研究機構}
+  - name: Bo Peng
+    affiliation: Pacific Northwest National Laboratory
   - name: {en: Chinami Takashima, ja: 高島千波}
     affiliation: {en: Waseda University, ja: 早稲田大学}
   - name: {en: Enhua Xu, ja: 許 恩華}
@@ -134,6 +136,9 @@ speakers:
     affiliation: {en: RIKEN Center for Computational Science, ja: 理化学研究所 計算科学研究センター}
   - name: {en: Masato Kobayashi, ja: 小林正人}
     affiliation: {en: Hokkaido University, ja: 北海道大学}
+  # Tentative yes (Nov 2026); program placement pending confirmation.
+  - name: Rahul Maitra
+    affiliation: Indian Institute of Technology Bombay
   - name: {en: Takeshi Yoshikawa, ja: 吉川武司}
     affiliation: {en: Toho University, ja: 東邦大学}
   - name: {en: Tomohito Otobe, ja: 乙部智仁}
@@ -165,16 +170,15 @@ program: TBA
 # To publish: delete `program: TBA`, rename `tentative_program` to
 # `program`, and delete the `speakers:` block (superseded by the schedule).
 #
-# The two `kind: tba` rows are the open seats for the two expected
-# additional speakers. Slot kinds (registration, welcome, lunch, break,
-# poster, discussion, tba) are translated via data/strings.yml ->
-# session_kinds; `keynote: true` marks a keynote row.
+# Slot kinds (registration, welcome, lunch, break, poster, discussion, tba)
+# are translated via data/strings.yml -> session_kinds; `keynote: true`
+# marks a keynote row.
 # -----------------------------------------------------------------------------
 tentative_program:
   - day: {en: "January 25th", ja: "1月25日"}
     slots:
       - {time: "09:00 - 09:40", kind: registration}
-      - {time: "09:40 - 10:00", kind: welcome}
+      - {time: "09:40 - 10:00", kind: welcome, note: {en: "with coffee", ja: "コーヒー付き"}}
       - time: "10:00 - 10:30"
         speaker: {en: Ayako Nakata, ja: 中田彩子}
         affiliation: {en: National Institute for Materials Science, ja: 物質・材料研究機構}
@@ -206,25 +210,25 @@ tentative_program:
       - time: "17:00 - 17:25"
         speaker: {en: Enhua Xu, ja: 許 恩華}
         affiliation: {en: RIKEN Center for Computational Science, ja: 理化学研究所 計算科学研究センター}
-      # Open seat: one more speaker still to be added
-      - {time: "17:30 - 18:00", kind: tba}
+      - time: "17:30 - 18:00"
+        speaker: {en: Tomohito Otobe, ja: 乙部智仁}
+        affiliation: {en: National Institutes for Quantum Science and Technology, ja: 量子科学技術研究開発機構}
       - {time: "18:10 -", kind: poster}
 
   - day: {en: "January 26th", ja: "1月26日"}
     slots:
       - {time: "09:00 - 09:40", kind: registration}
-      - {time: "09:40 - 10:00", kind: welcome}
-      - time: "10:00 - 10:30"
-        speaker: {en: Tomohito Otobe, ja: 乙部智仁}
-        affiliation: {en: National Institutes for Quantum Science and Technology, ja: 量子科学技術研究開発機構}
-      - {time: "10:30 - 10:50", kind: break}
-      - time: "10:50 - 11:20"
+      - time: "09:40 - 10:10"
+        speaker: Bo Peng
+        affiliation: Pacific Northwest National Laboratory
+      - {time: "10:10 - 10:30", kind: break}
+      - time: "10:35 - 11:05"
         speaker: {en: Hirofumi Yanagisawa, ja: 栁澤啓史}
         affiliation: {en: Shizuoka University, ja: 静岡大学}
-      - time: "11:25 - 11:55"
+      - time: "11:10 - 11:40"
         speaker: {en: Ayaki Sunaga, ja: 砂賀彩光}
         affiliation: {en: Hokkaido University, ja: 北海道大学}
-      - {time: "11:55 - 13:00", kind: lunch}
+      - {time: "11:45 - 13:00", kind: lunch}
       - time: "13:00 - 13:45"
         speaker: {en: Takeshi Yoshikawa, ja: 吉川武司}
         affiliation: {en: Toho University, ja: 東邦大学}

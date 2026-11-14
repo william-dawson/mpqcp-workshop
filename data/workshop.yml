@@ -136,9 +136,6 @@ speakers:
     affiliation: {en: RIKEN Center for Computational Science, ja: 理化学研究所 計算科学研究センター}
   - name: {en: Masato Kobayashi, ja: 小林正人}
     affiliation: {en: Hokkaido University, ja: 北海道大学}
-  # Tentative yes (Nov 2026); program placement pending confirmation.
-  - name: Rahul Maitra
-    affiliation: Indian Institute of Technology Bombay
   - name: {en: Takeshi Yoshikawa, ja: 吉川武司}
     affiliation: {en: Toho University, ja: 東邦大学}
   - name: {en: Tomohito Otobe, ja: 乙部智仁}

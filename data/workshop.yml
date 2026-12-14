@@ -101,7 +101,7 @@ details:
 # `kind` (looked up in data/strings.yml -> session_kinds) or
 # `speaker`/`affiliation`/`title`. `keynote: true` marks a keynote row; a
 # `note` renders as a parenthetical remark (the welcome coffee, an online
-# talk). A `tba` slot renders as a highlighted "to be announced" placeholder.
+# talk).
 # -----------------------------------------------------------------------------
 program:
   - day: {en: "January 25th", ja: "1月25日"}

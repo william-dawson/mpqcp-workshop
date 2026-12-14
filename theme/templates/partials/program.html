@@ -26,6 +26,7 @@
                     {% if slot.speaker %}
                         {{ m.tr(slot.speaker, lang) }}{% if slot.affiliation %} ({{ m.tr(slot.affiliation, lang) }}){% endif %}
                         {% if slot.title %} <u>{{ m.tr(slot.title, lang) }}</u>{% endif %}
+                        {% if slot.note %} ({{ m.tr(slot.note, lang) }}){% endif %}
                     {% elif slot.kind %}
                         {% set label = strings.session_kinds.get(slot.kind, slot.kind) %}
                         {% if slot.kind == 'tba' %}<span class="tba">{{ label }}</span>{% else %}{{ label }}{% endif %}

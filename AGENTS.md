@@ -45,7 +45,9 @@ or a per-language mapping (missing languages fall back to `en`):
 - `program` is either `TBA`, which renders as a one-line placeholder instead of
   a table, or a list of days, each with `slots`. A slot has a `time` plus either
   `kind` (looked up in `strings.yml` → `session_kinds`) or
-  `speaker`/`affiliation`/`title`. `keynote: true` marks a keynote row. The
+  `speaker`/`affiliation`/`title`. `keynote: true` marks a keynote row. A
+  `note` renders as a parenthetical remark on either kind of row (the welcome
+  coffee, an online talk). The
   file has a worked example in a comment.
 - `past_editions` is a list of `{year, url}`, newest first, rendered as a row of
   links at the bottom of the page. Older editions are still hosted on

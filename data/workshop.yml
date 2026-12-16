@@ -175,8 +175,9 @@ program:
       - time: "16:10 - 16:40"
         speaker: {en: Junya Onishi, ja: 大西順也}
         affiliation: {en: RIKEN Center for Computational Science, ja: 理化学研究所 計算科学研究センター}
-      # Open seat: one more speaker still to be added
-      - {time: "16:45 - 17:15", kind: tba}
+      - time: "16:45 - 17:15"
+        speaker: {en: Kentaro Yamamoto, ja: 山本健太郎}
+        affiliation: Quantinuum
       - {time: "17:20 - 17:30", kind: discussion}
 
 # -----------------------------------------------------------------------------

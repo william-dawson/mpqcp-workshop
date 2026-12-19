@@ -3,3 +3,6 @@ __pycache__/
 *.pyc
 .DS_Store
 .venv/
+
+# Bookkeeping: personal data - never publish
+mpqcp2027-speaker-emails.csv

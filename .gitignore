@@ -5,4 +5,4 @@ __pycache__/
 .venv/
 
 # Bookkeeping: personal data - never publish
-mpqcp2027-speaker-emails.csv
+mpqcp2027-contacts.csv

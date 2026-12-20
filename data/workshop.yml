@@ -136,11 +136,11 @@ program:
         speaker: {en: Hiroshi Shinaoka, ja: 品岡寛}
         affiliation: {en: Saitama University, ja: 埼玉大学}
       - {time: "16:40 - 17:00", kind: break}
-      - time: "17:00 - 17:25"
+      - time: "17:00 - 17:30"
         speaker: Joseph Schuchart
         affiliation: Stony Brook University
         note: {en: "presenting online", ja: "オンライン講演"}
-      - time: "17:30 - 18:00"
+      - time: "17:35 - 18:05"
         speaker: {en: Tomohito Otobe, ja: 乙部智仁}
         affiliation: {en: National Institutes for Quantum Science and Technology, ja: 量子科学技術研究開発機構}
       - {time: "18:10 -", kind: poster}

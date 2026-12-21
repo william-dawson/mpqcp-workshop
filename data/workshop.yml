@@ -170,7 +170,7 @@ program:
         affiliation: {en: National Institute for Materials Science, ja: 物質・材料研究機構}
       - {time: "14:45 - 15:15", kind: break}
       - time: "15:20 - 15:50"
-        speaker: {en: Kentaro Yamamoto, ja: 山本健太郎}
+        speaker: {en: Kentaro Yamamoto, ja: 山本憲太郎}
         affiliation: Quantinuum
       - time: "15:55 - 16:25"
         speaker: {en: Tomonori Shirakawa, ja: 白川知功}
